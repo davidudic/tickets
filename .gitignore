@@ -1,0 +1,14 @@
+# Only publish the local QA project and its synthetic test cases.
+/*
+!/.gitignore
+!/README.md
+!/run.py
+!/registration_qa/
+/registration_qa/*
+!/registration_qa/.gitignore
+!/registration_qa/README.md
+!/registration_qa/cases.csv
+!/registration_qa/check_proxy.py
+!/registration_qa/requirements.txt
+!/registration_qa/run.py
+!/registration_qa/sandbox.py

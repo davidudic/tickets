@@ -1,0 +1,6 @@
+name,address,phone,email,expected
+Test One,1 Example Lane,2025550101,one@example.test,queued
+Test Two,2 Example Lane,2025550102,invalid,email
+Test Three,3 Example Lane,123,three@example.test,phone
+,4 Example Lane,2025550104,four@example.test,name
+Test Five,,2025550105,five@example.test,address
